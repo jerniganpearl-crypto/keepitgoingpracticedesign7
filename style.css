@@ -1,0 +1,538 @@
+@charset "utf-8";
+*{
+    margin:0;
+    padding: 0;
+    font-family:'Montserrat', sans-serif
+}
+.wrapper{
+    width: 1170px;
+    margin:auto;
+}
+
+
+body{
+    background: linear-gradient(rgba(231, 169, 169, 0.7),rgba(175, 63, 63, 0.7)) url("/images/backgroundcitysimple.jpg");
+    height: 100vh;
+    background-size: cover;
+    background-position: center center;
+    position: relative;
+}
+
+.nav-area{
+    float: right;
+    list-style: none;
+    margin-top: 20px;
+    padding-right: 10px;
+
+}
+.nav-area li{
+    display: inline-block;
+}
+
+.nav-area li a{
+    color: #0cbb4f;
+    text-decoration: none;
+    padding: 5px 20px;
+    font-size: 14px;
+}
+
+.nav-area li a:hover{
+    background: #788318;
+    color:#333;
+}
+
+    .logo img{ 
+        width: 150px;
+        float:left;
+        padding-left: 5%;
+        padding-top: 2%;
+        filter: invert(l);
+                <head>
+          <style>
+          </style>
+        </head>
+
+    }
+
+.welcome-text{
+    position: absolute;
+    margin: 20% 30%;
+    text-align: center;
+}
+
+.welcome-text h1{
+    text-align: center;
+    color: #ffffff;
+    text-transform: uppercase;
+    font-size: 80px;
+  color: rgb(17, 130, 134);
+  text-shadow: 1px 1px 2px #000000;
+}
+
+}
+
+.welcome-text a{
+    border: 1px solid #110d0d;
+    padding: 10px 25px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 14px;
+    margin-top: 20px;
+    display: inline-block;
+    color: #ffffff;
+}
+
+.welcome-text a:hover{
+    background: #351313;
+    color: #333;
+}
+.welcome-text p{
+    color:#ffffff;
+}
+
+nav bar
+/* Remove default list styles */
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #333; /* For visibility */
+}
+
+/* Make each list item display inline */
+nav ul li {
+  display: inline-block;
+}
+
+/* Style the links */
+nav li a {
+  display: block;
+  padding: 15px;
+  color: white;
+  text-decoration: none;
+}
+
+/* Add a hover effect */
+nav li a:hover {
+  background-color: #555;
+}
+
+
+
+service page
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    background-color: #137aa3;
+    color: #333;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
+
+header {
+    background: #333;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+.services {
+    padding: 2rem 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.service-card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    transition: transform 0.3s ease-in-out;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+}
+
+.service-card img {
+    width: 100%;
+    height: auto;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h2 {
+    margin-top: 0;
+    color: #007bff;
+}
+
+.card-content p {
+    margin-bottom: 20px;
+}
+
+.card-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.email-btn, .purchase-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    text-align: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.email-btn {
+    background-color: #136a8d;
+    color: #333;
+    border: 1px solid #ccc;
+}
+
+.email-btn:hover {
+    background-color: #e2e2e2;
+}
+
+.purchase-btn {
+    background-color: #28a745;
+    color: #fff;
+    border: none;
+}
+
+.purchase-btn:hover {
+    background-color: #218838;
+}
+
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 20px;
+}
+contact page
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #635151;
+    color: #967979;
+}
+
+.contact-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    background: #c7b3b3;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.contact-info, .contact-form, .contact-map {
+    flex: 1 1 300px;
+    padding: 20px;
+}
+
+h2 {
+    color: #0056b3;
+    border-bottom: 0px solid #aecaee;
+    padding-bottom: 10px;
+}
+
+.contact-image {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    margin: 10px 0;
+}
+
+.social-icons a {
+    color: #0056b3;
+    margin-right: 15px;
+    font-size: 24px;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: #004494;
+}
+
+.form-group {
+    margin-bottom: 5px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 1px;
+    font-weight: bold;
+}
+
+.form-group input, .form-group textarea {
+    width: 50%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.submit-btn {
+    display: inline-block;
+    padding: 12px 20px;
+    border: none;
+    background-color: #0056b3;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: #004494;
+}
+
+.contact-map iframe {
+    width: 50%;
+    height: 300px;
+    border-radius: 8px;
+    border: none;
+}
+
+#form-status {
+    margin-top: 15px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: auto;
+    }
+}
+
+
+contact nav bar
+/* Removes default list styling */
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #000000; /* Sets a background color for the navigation bar */
+  overflow: hidden; /* Ensures the background color covers the entire bar */
+}
+
+/* Styles list items to be horizontal */
+li {
+  float: left; /* Arranges list items to float next to each other */
+}
+
+/* Styles the navigation links */
+li a {
+  display: block; /* Makes the entire link area clickable */
+  color: rgb(0, 0, 0);
+  text-align: center;
+  padding: 14px 16px; /* Adds padding inside the link items */
+  text-decoration: none; /* Removes the underline from links */
+}
+
+/* Adds a hover effect for user interaction */
+li a:hover {
+  background-color: #000000;
+}
+
+about us 
+
+.navbar ul {
+  list-style-type: none; /* Removes bullet points */
+  margin: 0;
+  padding: 0;
+  background-color: #f1f1f1; /* Sets a light gray background */
+  overflow: hidden; /* Contains the floating list items */
+}
+
+.navbar li {
+  float: center; /* Arranges the list items horizontally */
+}
+
+.navbar a {
+  display:flex : /* Makes the entire link area clickable */
+  padding: 4px 6px;
+  text-decoration: none; /* Removes the underline from links */
+  color: black; /* Sets the text color to black */
+}
+
+.navbar a:hover {
+  background-color: #ddd; /* Adds a darker gray hover effect */
+}
+
+
+/* Color Palette: Customize these values to change the page's color scheme */
+/* Basic Reset and Body Styling */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Navigation Bar Styling */
+.navbar {
+    background-color: #333;
+    overflow: hidden;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: anchor-center;
+    padding: 0 20px;
+    box-sizing: border-box;
+    flex-direction: row-reverse;
+}
+
+.brand {
+    color: white;
+    font-size: 1.5rem;
+    text-decoration: none;
+    padding: 14px 16px;
+}
+
+.nav-links a {
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    transition: background-color 0.3s;
+}
+
+.nav-links a:hover {
+    background-color: #575757;
+    color: white;
+}
+
+.nav-links a.active {
+    background-color: #04AA6D;
+}
+
+.icon {
+    display: none;
+    color: white;
+    font-size: 1.5rem;
+    padding: 14px 16px;
+    cursor: pointer;
+}
+
+
+
+
+
+/* About Us Section Styling */
+.about-section {
+    padding: 80px 20px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.about-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.about-container {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.about-image-container {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.color-change-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    filter: hue-rotate(0deg); /* Initial state */
+    transition: filter 0.5s ease-in-out;
+}
+
+/* Image Color Change Effect on Hover */
+.about-image-container:hover .color-change-img {
+    filter: hue-rotate(180deg); /* Change to a different hue on hover */
+}
+
+.about-content {
+    flex: 2;
+}
+
+/* Responsive Design for smaller screens */
+@media screen and (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap;
+        padding: 0;
+    }
+
+    .nav-links {
+        display: none;
+        width: 50%;
+        background-color: #444;
+    }
+
+    .nav-links.responsive {
+        display: block;
+    }
+
+    .nav-links a {
+        float: none;
+        display: block;
+        text-align: left;
+    }
+
+    .icon {
+        display: block;
+        position: absolute;
+        right: 0;
+        top: 0;
+    }
+
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+}
